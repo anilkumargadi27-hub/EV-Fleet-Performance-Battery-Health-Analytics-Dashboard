@@ -20,3 +20,17 @@ jobs:
           pid=$!
           trap 'kill "$pid"' EXIT
           curl -fsS --retry 12 --retry-connrefused --retry-delay 1 http://127.0.0.1:8501/_stcore/health
+  release:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'release: publish VoltRoute Intelligence v1.0.0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Publish the verified version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "VoltRoute Intelligence v1.0.0" \
+            --notes "First public release. Explore the synthetic EV fleet, battery forecasts, maintenance triage, financial scenarios and exports at https://voltroute-intelligence.onrender.com."
