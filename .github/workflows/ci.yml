@@ -22,7 +22,8 @@ jobs:
           curl -fsS --retry 12 --retry-connrefused --retry-delay 1 http://127.0.0.1:8501/_stcore/health
   release:
     needs: verify
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'release: publish VoltRoute Intelligence v1.0.0'
+    if: >-
+      github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'fix: validate workflow syntax and publish v1.0.0'
     runs-on: ubuntu-latest
     permissions:
       contents: write

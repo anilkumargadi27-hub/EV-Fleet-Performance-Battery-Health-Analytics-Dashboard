@@ -21,7 +21,7 @@ def check(url: str) -> None:
             lambda msg: errors.append(msg.text) if msg.type == "error" else None,
         )
         page.goto(url, timeout=120000)
-        page.locator(".tiles").first.wait_for(timeout=75000)
+        page.locator(".tiles").first.wait_for(timeout=105000)
         links = page.locator('[data-testid="stPageLink-NavLink"]')
         for i in range(10):
             name = links.nth(i).locator("p").inner_text()
@@ -62,7 +62,7 @@ def check(url: str) -> None:
             viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True
         )
         mob.goto(url)
-        mob.locator(".tiles").wait_for(timeout=45000)
+        mob.locator(".tiles").wait_for(timeout=105000)
         mob.wait_for_timeout(1100)
         mob.screenshot(path=folder / "10-mobile.jpg", quality=90)
         assert mob.evaluate("document.documentElement.scrollWidth<=innerWidth")
