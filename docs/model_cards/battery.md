@@ -1,0 +1,2 @@
+### Battery health
+A trailing seven-day mean and a 60-day loss slope project 30 days ahead. The observed SoH at the forecast origin is the baseline. Width uses the 90th percentile of absolute validation residuals. Coverage compares against hidden simulated health. The band is conservative because reported SoH contains sensor noise. The 80% projection extrapolates far beyond the observed year and has no validated end-of-life accuracy.
