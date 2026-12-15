@@ -59,3 +59,9 @@ html,body,.stApp,[data-testid=stAppViewContainer], [data-testid=stHeader]{backgr
 .brand img{width:37px;height:37px}
 .eyebrow{color:var(--dim)!important;display:block!important}
 .head{align-items:flex-end}
+[data-testid=stHeader]{background:transparent!important;pointer-events:none}
+[data-testid=stHeader] button,[data-testid=stSidebarCollapsedControl]{pointer-events:auto}
+[data-testid=stPageLink-NavLink] *{color:inherit!important}
+[data-testid=stSidebar] [data-testid=stPageLink-NavLink] p,[data-testid=stSidebar] [data-testid=stPageLink-NavLink] [data-testid=stIconMaterial]{color:var(--text)!important}
+[data-testid=stExpander] summary,[data-testid=stBaseButton-secondary] p,[data-testid=stSidebarCollapseButton] button,[data-testid=stSidebarCollapsedControl] button,[data-testid=stText] {color:var(--text)!important}
+@media(max-width:850px){.sub{font-size:11px}.eyebrow{font-size:10px}[data-testid=stMainBlockContainer]{padding-top:63px!important}}

@@ -30,7 +30,7 @@ def lab(d, prev, ch, ev, metrics) -> None:
         [
             ("Annual savings", f"₹{r['savings']:,.0f}", "Net opportunity", []),
             ("Downtime saved", f"{r['hours']:,.0f} h", "Per year", []),
-            ("Battery life", f"{r['months']:+.1f} mo", "Sensitivity estimate", []),
+            ("Battery life", f"{r['months']:+z.1f} mo", "Sensitivity estimate", []),
             ("Energy saved", f"{r['energy']:,.0f}", "kWh per year", []),
         ]
     )
