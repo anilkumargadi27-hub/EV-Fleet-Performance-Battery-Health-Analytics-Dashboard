@@ -10,6 +10,5 @@ __pycache__/
 data/raw/
 data/ground_truth/
 data/features/
-data/processed/trips.parquet
 *.log
 .DS_Store
