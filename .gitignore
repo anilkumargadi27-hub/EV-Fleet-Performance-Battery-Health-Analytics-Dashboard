@@ -1,0 +1,15 @@
+.venv/
+.codex/
+.env
+__pycache__/
+*.pyc
+*.duckdb*
+.coverage*
+.pytest_cache/
+.ruff_cache/
+data/raw/
+data/ground_truth/
+data/features/
+data/processed/trips.parquet
+*.log
+.DS_Store
